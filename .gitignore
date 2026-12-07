@@ -1,0 +1,8 @@
+mesh_config.json
+lamp_control_data.json
+lamp_control.log
+lamp_control.log.*
+*.lamp
+*.lamba
+*.tmp
+__pycache__/

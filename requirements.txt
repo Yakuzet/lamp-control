@@ -1,0 +1,4 @@
+bleak>=1.0
+cryptography>=42
+pystray>=0.19
+Pillow>=10
