@@ -1,3 +1,5 @@
+<sub><sup><i>AI copilot used</i></sup></sub>
+
 # Lamp Control
 
 Windows and Android app for LEDVANCE Bluetooth (SIG Mesh) bulbs. No official app or account needed.
